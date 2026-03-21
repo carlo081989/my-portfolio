@@ -62,6 +62,7 @@ export const featuredProjects: Project[] = [
     ],
     status: "In development",
     statusTone: "development",
+    statusHref: "https://cpontill-security-system.web.app",
     ctaHref: "#contact",
     visualLabel: "Events, check-ins, and venue-aware digital layers.",
     accentClassName:
