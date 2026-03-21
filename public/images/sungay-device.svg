@@ -1,0 +1,34 @@
+<svg width="720" height="860" viewBox="0 0 720 860" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="860" rx="52" fill="#071018"/>
+  <rect x="170" y="28" width="380" height="804" rx="54" fill="#04080D" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <rect x="282" y="54" width="156" height="18" rx="9" fill="#101922"/>
+  <rect x="192" y="102" width="336" height="706" rx="38" fill="#08131B"/>
+  <rect x="218" y="136" width="284" height="128" rx="28" fill="url(#paint0_linear)"/>
+  <circle cx="274" cy="191" r="34" fill="#D8F7F2" fill-opacity="0.18"/>
+  <rect x="324" y="166" width="108" height="14" rx="7" fill="#D5E7F0" fill-opacity="0.84"/>
+  <rect x="324" y="192" width="86" height="10" rx="5" fill="#D5E7F0" fill-opacity="0.38"/>
+  <rect x="324" y="218" width="72" height="10" rx="5" fill="#D5E7F0" fill-opacity="0.22"/>
+  <rect x="218" y="286" width="284" height="196" rx="28" fill="#0D1720" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <rect x="242" y="314" width="112" height="12" rx="6" fill="#A7BBC7" fill-opacity="0.38"/>
+  <rect x="242" y="342" width="188" height="9" rx="4.5" fill="#A7BBC7" fill-opacity="0.18"/>
+  <circle cx="272" cy="404" r="48" fill="#53D8C5" fill-opacity="0.18"/>
+  <circle cx="360" cy="382" r="34" fill="#53D8C5" fill-opacity="0.14"/>
+  <circle cx="430" cy="422" r="28" fill="#53D8C5" fill-opacity="0.1"/>
+  <path d="M272 404L360 382L430 422" stroke="#7DF3DF" stroke-opacity="0.65" stroke-width="3" stroke-linecap="round"/>
+  <rect x="218" y="506" width="136" height="122" rx="24" fill="#0D1720" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <rect x="242" y="534" width="78" height="10" rx="5" fill="#A7BBC7" fill-opacity="0.38"/>
+  <rect x="242" y="558" width="90" height="34" rx="17" fill="#103139"/>
+  <rect x="382" y="506" width="120" height="122" rx="24" fill="#0D1720" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <rect x="404" y="534" width="72" height="10" rx="5" fill="#A7BBC7" fill-opacity="0.38"/>
+  <rect x="404" y="558" width="64" height="64" rx="32" fill="#53D8C5" fill-opacity="0.12"/>
+  <rect x="218" y="652" width="284" height="126" rx="28" fill="#0D1720" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <rect x="242" y="680" width="126" height="12" rx="6" fill="#A7BBC7" fill-opacity="0.38"/>
+  <rect x="242" y="708" width="212" height="10" rx="5" fill="#A7BBC7" fill-opacity="0.18"/>
+  <rect x="242" y="730" width="164" height="10" rx="5" fill="#A7BBC7" fill-opacity="0.18"/>
+  <defs>
+    <linearGradient id="paint0_linear" x1="218" y1="136" x2="502" y2="264" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#183C44"/>
+      <stop offset="1" stop-color="#0D1720"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(94, 231, 210, 0.14), transparent 28%),
+    radial-gradient(circle at 85% 18%, rgba(84, 156, 255, 0.1), transparent 24%),
+    linear-gradient(180deg, #06090d 0%, #06090d 30%, #081018 100%);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 96px 96px;
+  mask-image: radial-gradient(circle at center, black 28%, transparent 88%);
+  opacity: 0.32;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at center, rgba(255, 255, 255, 0.025), transparent 55%),
+    linear-gradient(transparent, rgba(255, 255, 255, 0.02));
+  opacity: 0.5;
+}
+
+::selection {
+  background: rgba(94, 231, 210, 0.22);
+  color: #f8fafc;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@layer components {
+  .surface-card {
+    @apply rounded-2xl border border-white/10 bg-white/[0.03] shadow-soft;
+  }
+
+  .glass-card {
+    @apply rounded-2xl border border-white/12 bg-white/[0.06] backdrop-blur-xl shadow-glow;
+  }
+
+  .section-ring {
+    @apply border border-white/10 bg-white/[0.02];
+  }
+
+  .section-copy {
+    @apply text-base leading-8 text-slate-300 sm:text-lg;
+  }
+}

@@ -1,0 +1,19 @@
+Carlo Pontillas
+Product-Focused Software Engineer
+
+Focus
+- Mobile apps
+- Backend systems
+- AI-assisted workflows
+
+Positioning
+Carlo turns ideas into usable products end to end.
+
+Primary strengths
+- Flutter and Firebase application development
+- Product design and MVP scoping
+- Backend architecture and real-time systems
+- AI workflow prototyping and automation concepts
+
+Portfolio
+See the website homepage for featured work, including Sungay, Haven, and an AI Agent System prototype.

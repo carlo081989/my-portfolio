@@ -1,0 +1,24 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#06090D"/>
+  <circle cx="170" cy="110" r="190" fill="#103139"/>
+  <circle cx="1010" cy="120" r="180" fill="#0F2331"/>
+  <circle cx="965" cy="536" r="210" fill="#0A1620"/>
+  <rect x="72" y="72" width="1056" height="486" rx="32" fill="#0A1117" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <rect x="110" y="112" width="346" height="392" rx="28" fill="#08131B" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <rect x="140" y="148" width="286" height="140" rx="24" fill="#102A31"/>
+  <rect x="170" y="184" width="160" height="16" rx="8" fill="#D8F7F2" fill-opacity="0.78"/>
+  <rect x="170" y="214" width="114" height="10" rx="5" fill="#D8F7F2" fill-opacity="0.24"/>
+  <rect x="140" y="316" width="286" height="156" rx="24" fill="#0D1720" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <circle cx="216" cy="394" r="42" fill="#53D8C5" fill-opacity="0.16"/>
+  <circle cx="300" cy="378" r="28" fill="#53D8C5" fill-opacity="0.1"/>
+  <path d="M216 394L300 378L360 420" stroke="#7DF3DF" stroke-opacity="0.7" stroke-width="3" stroke-linecap="round"/>
+  <rect x="520" y="160" width="522" height="24" rx="12" fill="#5EE7D2"/>
+  <rect x="520" y="212" width="412" height="22" rx="11" fill="#E8EEF4"/>
+  <rect x="520" y="260" width="468" height="16" rx="8" fill="#A7BBC7" fill-opacity="0.4"/>
+  <rect x="520" y="294" width="430" height="16" rx="8" fill="#A7BBC7" fill-opacity="0.22"/>
+  <rect x="520" y="328" width="452" height="16" rx="8" fill="#A7BBC7" fill-opacity="0.22"/>
+  <rect x="520" y="390" width="162" height="44" rx="22" fill="#5EE7D2"/>
+  <rect x="702" y="390" width="156" height="44" rx="22" fill="#101922" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <rect x="520" y="466" width="164" height="14" rx="7" fill="#A7BBC7" fill-opacity="0.4"/>
+  <rect x="520" y="494" width="206" height="14" rx="7" fill="#A7BBC7" fill-opacity="0.22"/>
+</svg>
