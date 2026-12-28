@@ -57,14 +57,6 @@ function BulletList({ items }: Readonly<{ items: string[] }>) {
   );
 }
 
-function DraftNote({ children }: Readonly<{ children: React.ReactNode }>) {
-  return (
-    <p className="max-w-[68ch] rounded-2xl border border-dashed border-amber-300/50 px-4 py-3 text-sm leading-6 text-amber-200">
-      Draft: {children}
-    </p>
-  );
-}
-
 function Hero() {
   return (
     <header className="space-y-10 py-14 sm:py-16 lg:py-20">
@@ -86,11 +78,7 @@ function Hero() {
           {sungay.description}
         </p>
         <p className="section-copy max-w-[68ch]">{sungay.summary}</p>
-        {sungay.playStoreHref ? (
-          <Button href={sungay.playStoreHref}>View on Google Play</Button>
-        ) : showDrafts ? (
-          <DraftNote>the Google Play link goes here.</DraftNote>
-        ) : null}
+        <Button href={sungay.playStoreHref}>View on Google Play</Button>
       </div>
 
       <dl className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
@@ -379,15 +367,9 @@ export function SungayCaseStudy() {
           ))}
         </Chapter>
 
-        {learnings.length > 0 || showDrafts ? (
-          <Chapter id="learned" title="What I learned">
-            {learnings.length > 0 ? (
-              <Prose paragraphs={learnings} />
-            ) : (
-              <DraftNote>this section is waiting for Carlo’s own answers.</DraftNote>
-            )}
-          </Chapter>
-        ) : null}
+        <Chapter id="learned" title="What I learned">
+          <BulletList items={learnings} />
+        </Chapter>
 
         <div className="flex flex-wrap gap-4 border-t border-white/10 py-14 sm:py-16">
           <Button href="/#contact">Get in touch</Button>

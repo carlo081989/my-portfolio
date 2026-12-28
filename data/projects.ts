@@ -35,7 +35,7 @@ export const featuredProjects: Project[] = [
     ],
     status: "Published on Google Play",
     statusTone: "published",
-    statusHref: "https://sungay-production.web.app",
+    statusHref: "https://play.google.com/store/apps/details?id=ph.cpdigitalworks.sungay",
     ctaHref: "/case-studies/sungay",
     visualLabel: "Nearby profiles, presence signal, and live interaction flows.",
     accentClassName:

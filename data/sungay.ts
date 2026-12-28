@@ -18,11 +18,17 @@ export type Challenge = {
   result: string;
 };
 
-/** Google Play listing. The link appears on the page once this is set. */
-const playStoreHref: string | undefined = undefined;
+const playStoreHref = "https://play.google.com/store/apps/details?id=ph.cpdigitalworks.sungay";
 
-/** Carlo's own words. The section appears on the live site once this has entries. */
-const learnings: string[] = [];
+/** Carlo's own answers. */
+const learnings: string[] = [
+  "In February I believed the product should cater only to a specific group of people. Opening the app to more users gave it more color and vibes.",
+  "Next time, I would automate the App Store submission.",
+  "Claude Code helped me design a production-ready app.",
+  "Building for real-world behavior is different from building for screen engagement.",
+  "UX simplicity is critical for adoption.",
+  "Shipping matters more than perfection."
+];
 
 export const sungayCaseStudy = {
   title: "Sungay",
@@ -70,7 +76,13 @@ export const sungayCaseStudy = {
     {
       title: "Get a sense of someone",
       body: "Profiles carry photos, testimonials, posts, and short videos. People can choose woman, man, nonbinary, self-described, or prefer not to say. The app never infers identity from other data.",
-      screenshots: [{ label: "Profile", alt: "A Sungay profile with an edge-to-edge photo" }]
+      screenshots: [
+        {
+          src: "/images/sungay/profile.webp",
+          label: "Profile",
+          alt: "A Sungay profile with an edge-to-edge photo, face blurred, above activity, distance, likes, and testimonials"
+        }
+      ]
     },
     {
       title: "Trade vibes, then connect",
@@ -84,17 +96,37 @@ export const sungayCaseStudy = {
     },
     {
       title: "Meet in person",
-      body: "A meetup has a map, directions, live location, and its own chat. Scanning a QR code in person makes the two people friends, with a permanent chat and access to each other’s posts.",
+      body: "A meetup has a map, directions, live location, and its own chat. Scanning a QR code in person confirms the meetup and makes the two people friends.",
       screenshots: [
         { label: "Meetup map", alt: "A Sungay meetup map with directions and live location" },
         { label: "QR scan", alt: "Scanning a Sungay QR code to confirm a meetup" }
       ]
     },
     {
+      title: "Stay friends",
+      body: "Friends keep a permanent chat and can see each other’s posts. Chats support attachments and are cached for offline use.",
+      screenshots: [
+        {
+          src: "/images/sungay/friends.webp",
+          label: "Friends",
+          alt: "Sungay’s Friends screen with a grid of three friends, faces blurred, over an illustrated room"
+        },
+        {
+          src: "/images/sungay/chat.webp",
+          label: "Chat",
+          alt: "A Sungay chat in Filipino and English about where to meet"
+        }
+      ]
+    },
+    {
       title: "Stay in control",
       body: "Photos and videos are screened automatically. People can block someone, report a profile or anything posted, and delete their account in the app.",
       screenshots: [
-        { label: "Safety tools", alt: "Sungay’s reporting and blocking options" }
+        {
+          src: "/images/sungay/account.webp",
+          label: "Account and support",
+          alt: "Sungay’s account screen with notifications, terms, privacy policy, support, and account deletion"
+        }
       ]
     }
   ] as JourneyStage[],
