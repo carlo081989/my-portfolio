@@ -13,7 +13,7 @@ export type Project = {
   visualLabel: string;
   accentClassName: string;
   previewMode: "mobile" | "concept" | "workflow";
-  previewImage?: string;
+  previewImage?: string | null; // null shows the drawn placeholder
   previewAlt?: string;
 };
 
@@ -64,11 +64,11 @@ export const featuredProjects: Project[] = [
     statusTone: "development",
     statusHref: "https://cpontill-security-system.web.app",
     ctaHref: "/case-studies/haven",
-    visualLabel: "Places, events, and Tribes, with tools for hosts and operators. The preview is a concept visual, not a current app screenshot.",
+    visualLabel: "Places, events, and Tribes, with tools for hosts and operators.",
     accentClassName:
       "from-sky-400/16 via-teal-400/7 to-transparent",
     previewMode: "concept",
-    previewAlt: "Haven product concept preview"
+    previewImage: null
   },
   {
     slug: "ai-agent-system",

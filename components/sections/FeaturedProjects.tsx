@@ -158,7 +158,7 @@ function ProjectPreview({ project }: Readonly<{ project: Project }>) {
       : project.previewMode === "concept"
         ? ConceptFallback
         : WorkflowFallback;
-  const [imageFailed, setImageFailed] = useState(false);
+  const [imageFailed, setImageFailed] = useState(project.previewImage === null);
   const imageSrc = project.previewImage ?? `/images/projects/${project.slug}-preview.jpg`;
 
   return (

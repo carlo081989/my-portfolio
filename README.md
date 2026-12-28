@@ -24,7 +24,6 @@ Make sure these files exist before deploying:
 
 - `public/images/sungay-device.jpg`
 - `public/images/projects/sungay-preview.jpg`
-- `public/images/projects/haven-preview.jpg`
 - `public/resume/cpontill_resume.pdf`
 
 ## GitHub setup
