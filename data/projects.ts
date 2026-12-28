@@ -48,23 +48,23 @@ export const featuredProjects: Project[] = [
     slug: "haven",
     title: "Haven",
     tagline:
-      "Social + wellness platform designed around presence, events, and venue experience.",
+      "Map-first guide to places, gatherings, and communities where people feel they belong.",
     summary:
-      "A hybrid platform combining events, physical spaces, and digital interaction designed to encourage meaningful, real-world connection.",
+      "A location-based discovery and community platform rooted in Metro Manila, publicly branded as Discovery Haven. It connects places, events, and ongoing communities called Tribes.",
     whatIDid:
       "Designed system architecture, user flows, and multi-layer product concept spanning mobile, web, and physical venue integration.",
-    techStack: ["Flutter", "Firebase", "Web App Architecture", "Figma"],
+    techStack: ["Flutter", "Firebase", "TypeScript", "Cloud Functions", "Google Maps", "Figma"],
     keyFeatures: [
-      "Event-based interaction system",
-      "Check-ins and presence mechanics",
-      "Venue-integrated experience design",
-      "Calm UI system with themed overlays"
+      "Map-first place discovery with a curated list",
+      "Host-written “What to expect” details for events",
+      "RSVP and QR-supported check-in",
+      "Web administration for enterprise and operations"
     ],
     status: "In development",
     statusTone: "development",
     statusHref: "https://cpontill-security-system.web.app",
-    ctaHref: "#contact",
-    visualLabel: "Events, check-ins, and venue-aware digital layers.",
+    ctaHref: "/case-studies/haven",
+    visualLabel: "Places, events, and Tribes, with tools for hosts and operators. The preview is a concept visual, not a current app screenshot.",
     accentClassName:
       "from-sky-400/16 via-teal-400/7 to-transparent",
     previewMode: "concept",

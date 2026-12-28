@@ -22,11 +22,11 @@ export const siteConfig = {
 } as const;
 
 export const navLinks = [
-  { label: "About", href: "#about" },
-  { label: "Skills", href: "#skills" },
-  { label: "Projects", href: "#projects" },
-  { label: "Case Study", href: "#case-study" },
-  { label: "Contact", href: "#contact" }
+  { label: "About", href: "/#about" },
+  { label: "Skills", href: "/#skills" },
+  { label: "Projects", href: "/#projects" },
+  { label: "Case Study", href: "/#case-study" },
+  { label: "Contact", href: "/#contact" }
 ] as const;
 
 export const heroChips = [
