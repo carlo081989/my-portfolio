@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/images/og-cover.svg",
+        url: "/images/og-cover.png",
         width: 1200,
         height: 630,
         alt: "Carlo Pontillas portfolio preview"
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     title: "Carlo Pontillas — Product-Focused Software Engineer",
     description:
       "Portfolio of Carlo Pontillas, a software engineer building mobile apps, backend systems, and AI-assisted workflows.",
-    images: ["/images/og-cover.svg"]
+    images: ["/images/og-cover.png"]
   }
 };
 

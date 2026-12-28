@@ -13,7 +13,7 @@ export type Project = {
   visualLabel: string;
   accentClassName: string;
   previewMode: "mobile" | "concept" | "workflow";
-  previewImage?: string | null; // null shows the drawn placeholder
+  previewImage?: string;
   previewAlt?: string;
 };
 
@@ -42,7 +42,7 @@ export const featuredProjects: Project[] = [
     accentClassName:
       "from-teal-400/18 via-cyan-400/8 to-transparent",
     previewMode: "mobile",
-    previewAlt: "Sungay app preview"
+    previewAlt: "Illustration of Sungay: people shown nearby on a map beside a profile card"
   },
   {
     slug: "haven",
@@ -68,7 +68,8 @@ export const featuredProjects: Project[] = [
     accentClassName:
       "from-sky-400/16 via-teal-400/7 to-transparent",
     previewMode: "concept",
-    previewImage: null
+    previewAlt:
+      "Illustration of Haven: a map with place, event, and Tribe pins beside an event’s What to expect details"
   },
   {
     slug: "ai-agent-system",
@@ -93,7 +94,8 @@ export const featuredProjects: Project[] = [
     accentClassName:
       "from-emerald-300/16 via-slate-300/8 to-transparent",
     previewMode: "workflow",
-    previewAlt: "AI agent system workflow preview"
+    previewAlt:
+      "Diagram of the AI agent system: a planner splits a request into content, messaging, and task work, then combines the result"
   }
 ];
 

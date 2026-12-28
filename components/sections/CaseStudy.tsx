@@ -112,13 +112,16 @@ export function CaseStudy() {
 
                   <div className="overflow-hidden rounded-[30px] border border-white/10 bg-black/30 p-4">
                   <Image
-                    src="/images/sungay-device.jpg"
-                    alt="Sungay app placeholder in a mobile device frame"
-                    width={720}
-                    height={860}
-                      className="h-auto w-full"
-                      priority
+                    src="/images/sungay-phone-illustration.jpg"
+                    alt="Illustration of Sungay on a phone, with a map of people nearby above a list"
+                    width={1200}
+                    height={1400}
+                      className="h-auto w-full rounded-2xl"
+                      sizes="(min-width: 1024px) 50vw, 100vw"
                     />
+                    <p className="mt-3 text-sm text-slate-400">
+                      Illustration, not a product screenshot.
+                    </p>
                   </div>
 
                   <div className="grid gap-4 sm:grid-cols-3">

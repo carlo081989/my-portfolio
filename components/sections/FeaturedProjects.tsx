@@ -158,8 +158,8 @@ function ProjectPreview({ project }: Readonly<{ project: Project }>) {
       : project.previewMode === "concept"
         ? ConceptFallback
         : WorkflowFallback;
-  const [imageFailed, setImageFailed] = useState(project.previewImage === null);
-  const imageSrc = project.previewImage ?? `/images/projects/${project.slug}-preview.jpg`;
+  const [imageFailed, setImageFailed] = useState(false);
+  const imageSrc = project.previewImage ?? `/images/projects/${project.slug}-illustration.jpg`;
 
   return (
     <div className="relative flex h-full w-full flex-col justify-between">
@@ -182,6 +182,7 @@ function ProjectPreview({ project }: Readonly<{ project: Project }>) {
           ) : (
             <PreviewFallback />
           )}
+          <p className="mt-3 text-sm text-slate-400">Illustration, not a product screenshot.</p>
         </div>
       </div>
 

@@ -22,8 +22,11 @@ npm run start
 
 Make sure these files exist before deploying:
 
-- `public/images/sungay-device.jpg`
-- `public/images/projects/sungay-preview.jpg`
+- `public/images/sungay-phone-illustration.jpg`
+- `public/images/projects/sungay-illustration.jpg`
+- `public/images/projects/haven-illustration.jpg`
+- `public/images/projects/ai-agent-system-illustration.jpg`
+- `public/images/og-cover.png`
 - `public/resume/cpontill_resume.pdf`
 
 ## GitHub setup

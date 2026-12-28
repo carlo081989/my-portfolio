@@ -8,7 +8,7 @@ const title = "Haven Case Study — Carlo Pontillas";
 const { description } = havenCaseStudy;
 const images = [
   {
-    url: "/images/og-cover.svg",
+    url: "/images/og-cover.png",
     width: 1200,
     height: 630,
     alt: "Carlo Pontillas portfolio preview"
