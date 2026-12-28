@@ -21,23 +21,22 @@ export const featuredProjects: Project[] = [
   {
     slug: "sungay",
     title: "Sungay",
-    tagline: "Location-based social discovery app built for real-world connection.",
+    tagline: "From vibe to real connection.",
     summary:
-      "A location-based social discovery app designed to facilitate real-world connections between users.",
+      "A location-based social app for adults to discover people nearby and move step by step from a first hello to meeting in person.",
     whatIDid:
-      "Led end-to-end development—from concept, UX design, and mobile implementation to backend architecture and store deployment.",
+      "Solo developer and product owner: product design, mobile app, backend, web, release, and store compliance.",
     techStack: ["Flutter", "Firebase", "Firestore", "Cloud Functions", "Google Maps"],
     keyFeatures: [
-      "Location-based user discovery",
-      "Profile and interaction system",
-      "Real-time backend integration",
-      "Event and presence mechanics",
-      "Store-ready UI and branding"
+      "Nearby and travel discovery with filters",
+      "Connections that unlock in steps",
+      "Meetups confirmed by QR code and location",
+      "Photo and video screening, reporting, and blocking"
     ],
     status: "Published on Google Play",
     statusTone: "published",
     statusHref: "https://sungay-production.web.app",
-    ctaHref: "#case-study",
+    ctaHref: "/case-studies/sungay",
     visualLabel: "Nearby profiles, presence signal, and live interaction flows.",
     accentClassName:
       "from-teal-400/18 via-cyan-400/8 to-transparent",
@@ -98,40 +97,3 @@ export const featuredProjects: Project[] = [
       "Diagram of the AI agent system: a planner splits a request into content, messaging, and task work, then combines the result"
   }
 ];
-
-export const sungayCaseStudy = {
-  title: "Case Study: Sungay",
-  problem:
-    "Most social platforms prioritize online interaction but fail to create meaningful real-world connections.",
-  goal:
-    "Build a mobile app that encourages users to discover and interact with people nearby in a natural and location-driven way.",
-  constraints: [
-    "Privacy and discretion requirements",
-    "Real-time data handling",
-    "Scalable backend structure",
-    "Clean and intuitive UX"
-  ],
-  solution:
-    "Designed and built a location-based system using Flutter and Firebase that enables users to:",
-  solutionPoints: [
-    "Discover nearby profiles",
-    "Interact through structured flows",
-    "Engage based on real-world presence"
-  ],
-  technicalDecisions: [
-    "Firestore for real-time data sync",
-    "Cloud Functions for backend logic",
-    "Modular Flutter architecture for scalability",
-    "Location services integration"
-  ],
-  outcome: [
-    "Fully functional mobile app",
-    "Published on Google Play",
-    "Complete product lifecycle executed independently"
-  ],
-  learnings: [
-    "Building for real-world behavior is different from building for screen engagement",
-    "UX simplicity is critical for adoption",
-    "Shipping matters more than perfection"
-  ]
-} as const;
