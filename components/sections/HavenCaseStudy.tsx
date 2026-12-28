@@ -95,16 +95,6 @@ function Hero() {
             <dd className="text-base leading-7 text-white">{fact.value}</dd>
           </div>
         ))}
-        <div className="space-y-2">
-          <dt className="text-sm text-slate-400">Role</dt>
-          {haven.role ? (
-            <dd className="text-base leading-7 text-white">{haven.role}</dd>
-          ) : (
-            <dd className="rounded-lg border border-dashed border-amber-300/50 px-3 py-2 text-sm leading-6 text-amber-200">
-              [{haven.rolePlaceholder}]
-            </dd>
-          )}
-        </div>
       </dl>
 
       <p className="max-w-[68ch] text-base leading-7 text-slate-400">{haven.statusNote}</p>

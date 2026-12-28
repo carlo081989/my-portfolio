@@ -18,14 +18,15 @@ export const havenCaseStudy = {
   statusNote:
     "On this page, “implemented” means a feature is built in the project’s repository. It does not mean the feature is live for the public.",
 
-  // Set this once the role is confirmed. While it is null, the page shows a marked placeholder.
-  role: null as string | null,
-  rolePlaceholder: "To confirm: creator’s role and contribution",
-
   facts: [
     { label: "Product", value: "Mobile app and web administration" },
     { label: "Rooted in", value: "Metro Manila" },
-    { label: "Stage", value: "Active development and release preparation" }
+    { label: "Stage", value: "Active development and release preparation" },
+    {
+      label: "Role",
+      value:
+        "Designed system architecture, user flows, and multi-layer product concept spanning mobile, web, and physical venue integration."
+    }
   ],
 
   overview: {
